@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#f7f1e3"/>
+  <rect x="66" y="30" width="44" height="18" rx="6" fill="#2c2820" transform="rotate(14 88 39)"/>
+  <polygon points="82,48 108,48 128,126 102,126" fill="#c9a13b" stroke="#6d5320" stroke-width="3"/>
+  <polygon points="104,126 128,126 122,148 110,148" fill="#a9863e" stroke="#6d5320" stroke-width="3"/>
+  <rect x="150" y="58" width="15" height="104" rx="7" fill="#a9863e" stroke="#6d5320" stroke-width="2"/>
+  <circle cx="182" cy="92" r="17" fill="#d9b45c" stroke="#6d5320" stroke-width="3"/>
+  <rect x="52" y="156" width="128" height="13" fill="#2c2820"/>
+  <rect x="78" y="148" width="82" height="8" rx="2" fill="#cde6ec" stroke="#8fb3bd" stroke-width="2"/>
+  <ellipse cx="119" cy="152" rx="14" ry="3.5" fill="#b03a2e"/>
+  <circle cx="112" cy="182" r="17" fill="#f0f4ee" stroke="#8a6a2f" stroke-width="4"/>
+  <rect x="54" y="198" width="128" height="17" rx="6" fill="#6d5320"/>
+  <text x="198" y="228" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#3a2c18">914</text>
+</svg>

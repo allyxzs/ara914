@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+<rect width="820" height="360" fill="#f7f1e3"/>
+<text x="410" y="38" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#3a2c18">ARA 914 — importância por permutação (queda do R²)</text>
+<text x="410" y="62" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#6b5836">modelo de brinquedo, dados sintéticos, seed fixa</text>
+<text x="238" y="115" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#3a2c18">renda_mensal_k</text>
+<rect x="250" y="96" width="470" height="26" fill="#8a6a2f"/>
+<text x="728" y="115" font-family="Georgia,serif" font-size="15" fill="#3a2c18">1.4998</text>
+<text x="238" y="173" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#3a2c18">anos_emprego</text>
+<rect x="250" y="154" width="152" height="26" fill="#8a6a2f"/>
+<text x="410" y="173" font-family="Georgia,serif" font-size="15" fill="#3a2c18">0.4874</text>
+<text x="238" y="231" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#3a2c18">divida_ratio</text>
+<rect x="250" y="212" width="55" height="26" fill="#8a6a2f"/>
+<text x="313" y="231" font-family="Georgia,serif" font-size="15" fill="#3a2c18">0.1782</text>
+<text x="238" y="289" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#3a2c18">idade</text>
+<rect x="250" y="270" width="4" height="26" fill="#8a6a2f"/>
+<text x="262" y="289" font-family="Georgia,serif" font-size="15" fill="#3a2c18">0.0154</text>
+<text x="410" y="340" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#6b5836">embaralhar renda_mensal_k derruba o R² em 1.4998 — é o atributo que o brinquedo mais usa</text>
+</svg>
